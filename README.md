@@ -1,5 +1,6 @@
 # 👋 Hi, I'm Federico Cireza
 ---
+### 🤝 Let's Connect
 <p align="center">
   <a href="https://fcireza.vercel.app">
     <img src="https://skillicons.dev/icons?i=vercel" />
@@ -31,29 +32,32 @@ I believe in:
 ## 🏗️ What I Work With
 
 ### 💻 Backend
-- Node.js
-- NestJS
-- .NET (C#)
-- REST APIs
-- Modular & scalable architectures
-- Clean Architecture principles
+<p align="center">
+ <a href="#">
+    <img src="https://skillicons.dev/icons?i=js,ts,cs,dotnet,php,java,py,nestjs,nodejs" />
+  </a>
+</p>
 
 ### 🌐 Frontend
-- React
-- Next.js
-- TypeScript
-- Vite
+<p align="center">
+ <a href="#">
+    <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
+  </a>
+</p>
 
 ### 🛢️ Databases
-- PostgreSQL
-- MySQL
-- SQL Server
-
-### ⚙️ Dev & Cloud
-- Vercel
-- GitHub Actions
-- Docker (basics)
-- Environment configuration & deployments
+<p align="center">
+ <a href="#">
+    <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+  </a>
+</p>
+  
+### ⚙️ Dev & Tool
+<p align="center">
+ <a href="#">
+    <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,gitlab,postman,grafana,md,notion,phpstorm,vscode,bash,windows,linux" />
+  </a>
+</p>
 
 ---
 
@@ -73,14 +77,6 @@ Modern fullstack portfolio deployed on Vercel.
 - System design thinking
 - Performance optimization
 - AI Developer
-
----
-
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: https://www.linkedin.com/in/federico-cireza
-- 🌍 Portfolio: https://fcireza.vercel.app/
-- 📫 Open to new opportunities & collaborations
 
 ---
 
