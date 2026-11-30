@@ -1,0 +1,93 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Federico%20Cireza&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Uruguay&descAlignY=58&descSize=18" alt="Federico Cireza - Full Stack Developer" />
+
+<a href="https://fcireza.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Construyo+sistemas+que+escalan.;Escribo+c%C3%B3digo+que+perdura.;Herramientas+open+source+para+developers.;Explorando+herramientas+de+IA+para+developers." alt="Construyo sistemas que escalan. Escribo código que perdura." /></a>
+
+<br/>
+
+🌐 [English](README.md) · **Español**
+
+<br/>
+
+<a href="https://fcireza.vercel.app"><img src="https://img.shields.io/badge/Portfolio-fcireza.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/federico-cireza"><img src="https://img.shields.io/badge/LinkedIn-federico--cireza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.npmjs.com/~fcireza"><img src="https://img.shields.io/badge/npm-fcireza-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
+
+</div>
+
+---
+
+## 👋 Hola, soy Federico
+
+La mayoría del software no se rompe porque falte una funcionalidad. Se rompe porque nadie diseñó el **sistema** que lo rodea. Esa es la parte que disfruto.
+
+Soy **desarrollador full stack de Uruguay 🇺🇾** con mentalidad backend: diseño de APIs, integraciones, arquitectura limpia y código que otras personas (y yo en el futuro) puedan mantener de verdad. También me importa el front end, porque de poco sirve un buen rendimiento si la experiencia no es buena.
+
+> 🟢 **Abierto a nuevas oportunidades.** Si tenés un problema difícil, me encantaría escucharlo.
+
+---
+
+## 🚀 Lo que estoy construyendo
+
+| Proyecto | Qué hace | Stack |
+| :-- | :-- | :--: |
+| 🎥 [**ceibo-cap**](https://github.com/fcireza/ceibo-cap) | Grabador de pantalla open source de un solo clic para macOS, Windows y Linux. Vive en la barra de menú o en la bandeja del sistema y graba toda la pantalla o una sola app, con audio del sistema y micrófono. Sin cuentas, sin nube. | <img src="https://skillicons.dev/icons?i=rust,swift" height="28" alt="Rust, Swift" /> |
+| 🔀 [**gentle-accounts**](https://github.com/fcireza/gentle-accounts) | Cambiá entre tus cuentas de Claude, Codex y Anthropic en Gentle Shell y pi sin volver a loguearte. Perfiles work/personal, con un comando o un menú. | <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" /> |
+| 🎁 [**discount-management-system**](https://github.com/fcireza/discount-management-system) | Motor de descuentos con múltiples tipos de descuento, modelado con POO, polimorfismo y el patrón Factory. Incluye CRUD y simulación de descuentos. | <img src="https://skillicons.dev/icons?i=dotnet,react,ts" height="28" alt=".NET, React, TypeScript" /> |
+| 🌍 [**Portfolio**](https://fcireza.vercel.app) | Portfolio fullstack desplegado en Vercel, con separación entre frontend y backend y configuración por entorno. | <img src="https://skillicons.dev/icons?i=ts,vercel" height="28" alt="TypeScript, Vercel" /> |
+
+---
+
+## 🧠 Cómo pienso el código
+
+- 🧱 Código **mantenible y testeable**, siempre
+- 🧩 **Sistemas, no solo funcionalidades**
+- 📚 **Aprendizaje continuo** y profundidad técnica real
+- 🗣️ **Comunicación clara** entre negocio y tecnología
+
+---
+
+## 🏗️ Con qué trabajo
+
+### 💻 Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,cs,dotnet,php,java,py,nestjs,nodejs" />
+</p>
+
+### 🌐 Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
+</p>
+
+### 🛢️ Bases de datos
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+### ⚙️ Dev y herramientas
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,gitlab,postman,grafana,md,notion,phpstorm,vscode,bash,windows,linux" />
+</p>
+
+---
+
+## 📈 Foco actual
+
+- 🏛️ Arquitectura backend avanzada
+- 🔭 Diseño de sistemas
+- ⚡ Optimización de rendimiento
+- 🤖 Herramientas de IA para developers
+
+---
+
+## 📬 Hablemos
+
+¿Tenés un problema complicado, una idea o un proyecto open source que necesita una mano?
+Escribime por [LinkedIn](https://linkedin.com/in/federico-cireza) o mirá mi [portfolio](https://fcireza.vercel.app).
+
+<div align="center">
+
+*"Construí sistemas que escalan. Escribí código que perdura."*
+
+</div>
