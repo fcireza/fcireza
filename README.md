@@ -1,83 +1,89 @@
-# 👋 Hi, I'm Federico Cireza
----
-### 🤝 Let's Connect
-<p align="center">
-  <a href="https://fcireza.vercel.app">
-    <img src="https://skillicons.dev/icons?i=vercel" />
-  </a>
-  <a href="https://linkedin.com/in/federico-cireza">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://github.com/fcireza">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Federico%20Cireza&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Uruguay&descAlignY=58&descSize=18" alt="Federico Cireza - Full Stack Developer" />
+
+<a href="https://fcireza.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Build+systems+that+scale.;Write+code+that+lasts.;Open+source+tools+for+developers.;Exploring+AI+developer+tooling." alt="Build systems that scale. Write code that lasts." /></a>
+
+<br/>
+
+<a href="https://fcireza.vercel.app"><img src="https://img.shields.io/badge/Portfolio-fcireza.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/federico-cireza"><img src="https://img.shields.io/badge/LinkedIn-federico--cireza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.npmjs.com/~fcireza"><img src="https://img.shields.io/badge/npm-fcireza-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
+
+</div>
 
 ---
 
-## 🧠 About Me
+## 👋 Hey, I'm Federico
 
-I'm a developer passionate about building scalable systems and designing clean architectures that solve real-world problems.
+Most software doesn't break because a feature is missing. It breaks because nobody designed the **system** around it. That's the part I enjoy.
 
-I enjoy working on backend-heavy projects, API design, integrations, and fullstack applications that combine performance with great user experience.
+I'm a **full stack developer from Uruguay 🇺🇾** with a backend-heavy mindset: API design, integrations, clean architecture, and code that other people (and future me) can actually maintain. I also care about the front end, because great performance means little if the experience isn't great too.
 
-I believe in:
-- Writing maintainable and testable code
-- Thinking in systems, not just features
-- Continuous learning and technical depth
-- Clear communication between business and tech
+> 🟢 **Open to new opportunities.** If you have a hard problem, I'd like to hear about it.
 
 ---
 
-## 🏗️ What I Work With
+## 🚀 What I'm building
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| 🎥 [**ceibo-cap**](https://github.com/fcireza/ceibo-cap) | Open-source, one-click screen recorder for macOS, Windows & Linux. It lives in your menu bar or tray and records the full screen or a single app, with system audio and mic. No accounts, no cloud. | Rust · Swift |
+| 🔀 [**gentle-accounts**](https://github.com/fcireza/gentle-accounts) | Switch between your Claude, Codex and Anthropic accounts in Gentle Shell and pi without logging in again. Work and personal profiles, one command or a menu. | TypeScript |
+| 🎁 [**discount-management-system**](https://github.com/fcireza/discount-management-system) | A discount engine with multiple discount types, modeled with OOP, polymorphism and the Factory pattern. Includes CRUD and discount simulation. | .NET Web API · React · TypeScript |
+| 🌍 [**Portfolio**](https://fcireza.vercel.app) | Fullstack portfolio deployed on Vercel, with frontend/backend separation and environment-based configuration. | TypeScript · Vercel |
+
+---
+
+## 🧠 How I think about code
+
+- 🧱 **Maintainable and testable** code, always
+- 🧩 **Systems, not just features**
+- 📚 **Continuous learning** and real technical depth
+- 🗣️ **Clear communication** between business and tech
+
+---
+
+## 🏗️ What I work with
 
 ### 💻 Backend
 <p align="center">
- <a href="#">
-    <img src="https://skillicons.dev/icons?i=js,ts,cs,dotnet,php,java,py,nestjs,nodejs" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=js,ts,cs,dotnet,php,java,py,nestjs,nodejs" />
 </p>
 
 ### 🌐 Frontend
 <p align="center">
- <a href="#">
-    <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
 </p>
 
 ### 🛢️ Databases
 <p align="center">
- <a href="#">
-    <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
 </p>
-  
-### ⚙️ Dev & Tool
+
+### ⚙️ Dev & Tools
 <p align="center">
- <a href="#">
-    <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,gitlab,postman,grafana,md,notion,phpstorm,vscode,bash,windows,linux" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,gitlab,postman,grafana,md,notion,phpstorm,vscode,bash,windows,linux" />
 </p>
 
 ---
 
-### 🌍 Personal Portfolio
-Modern fullstack portfolio deployed on Vercel.
+## 📈 Currently focused on
 
-- Frontend + Backend separation
-- Environment-based configuration
-
-🔗 Live: https://fcireza.vercel.app/
-
----
-
-## 📈 Current Focus
-
-- Advanced backend architecture
-- System design thinking
-- Performance optimization
-- AI Developer
+- 🏛️ Advanced backend architecture
+- 🔭 System design thinking
+- ⚡ Performance optimization
+- 🤖 AI developer tooling
 
 ---
 
-> "Build systems that scale. Write code that lasts."
+## 📬 Let's talk
+
+Got a messy problem, an idea, or an open-source project that needs a hand?
+Reach me on [LinkedIn](https://linkedin.com/in/federico-cireza) or take a look at my [portfolio](https://fcireza.vercel.app).
+
+<div align="center">
+
+*"Build systems that scale. Write code that lasts."*
+
+</div>
