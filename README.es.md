@@ -72,6 +72,23 @@ Soy **desarrollador full stack de Uruguay 🇺🇾** con mentalidad backend: dis
 
 ---
 
+## 🤖 Herramientas de IA
+
+Las herramientas de IA de mi día a día.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
+  <img src="https://img.shields.io/badge/Copilot-1F6FEB?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Gentle--AI-1E293B?style=for-the-badge" alt="Gentle-AI" />
+  <img src="https://img.shields.io/badge/Gentle--Shell-1E293B?style=for-the-badge" alt="Gentle-Shell" />
+  <img src="https://img.shields.io/badge/Engram-1E293B?style=for-the-badge" alt="Engram" />
+  <img src="https://img.shields.io/badge/Opencode-1E293B?style=for-the-badge" alt="Opencode" />
+  <img src="https://img.shields.io/badge/Herdr-1E293B?style=for-the-badge" alt="Herdr" />
+</p>
+
+---
+
 ## 📈 Foco actual
 
 - 🏛️ Arquitectura backend avanzada
