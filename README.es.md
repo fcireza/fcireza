@@ -32,10 +32,10 @@ Soy **desarrollador full stack de Uruguay 🇺🇾** con mentalidad backend: dis
 
 | Proyecto | Qué hace | Stack |
 | :-- | :-- | :--: |
-| 🎥 [**ceibo-cap**](https://github.com/fcireza/ceibo-cap) | Grabador de pantalla open source de un solo clic para macOS, Windows y Linux. Vive en la barra de menú o en la bandeja del sistema y graba toda la pantalla o una sola app, con audio del sistema y micrófono. Sin cuentas, sin nube. | <img src="https://skillicons.dev/icons?i=rust,swift" height="28" alt="Rust, Swift" /> |
-| 🔀 [**gentle-accounts**](https://github.com/fcireza/gentle-accounts) | Cambiá entre tus cuentas de Claude, Codex y Anthropic en Gentle Shell y pi sin volver a loguearte. Perfiles work/personal, con un comando o un menú. | <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" /> |
-| 🎁 [**discount-management-system**](https://github.com/fcireza/discount-management-system) | Motor de descuentos con múltiples tipos de descuento, modelado con POO, polimorfismo y el patrón Factory. Incluye CRUD y simulación de descuentos. | <img src="https://skillicons.dev/icons?i=dotnet,react,ts" height="28" alt=".NET, React, TypeScript" /> |
-| 🌍 [**Portfolio**](https://fcireza.vercel.app) | Portfolio fullstack desplegado en Vercel, con separación entre frontend y backend y configuración por entorno. | <img src="https://skillicons.dev/icons?i=ts,vercel" height="28" alt="TypeScript, Vercel" /> |
+| 🎥 [**ceibo-cap**](https://github.com/fcireza/ceibo-cap) | Grabador de pantalla open source de un solo clic para macOS, Windows y Linux. Vive en la barra de menú o en la bandeja del sistema y graba toda la pantalla o una sola app, con audio del sistema y micrófono. Sin cuentas, sin nube. | <img src="https://skillicons.dev/icons?i=rust,swift" height="28" alt="" /><br/>Rust · Swift |
+| 🔀 [**gentle-accounts**](https://github.com/fcireza/gentle-accounts) | Cambiá entre tus cuentas de Claude, Codex y Anthropic en Gentle Shell y pi sin volver a loguearte. Perfiles work/personal, con un comando o un menú. | <img src="https://skillicons.dev/icons?i=ts" height="28" alt="" /><br/>TypeScript |
+| 🎁 [**discount-management-system**](https://github.com/fcireza/discount-management-system) | Motor de descuentos con múltiples tipos de descuento, modelado con POO, polimorfismo y el patrón Factory. Incluye CRUD y simulación de descuentos. | <img src="https://skillicons.dev/icons?i=dotnet,react,ts" height="28" alt="" /><br/>.NET · React · TypeScript |
+| 🌍 [**Portfolio**](https://fcireza.vercel.app) | Portfolio fullstack desplegado en Vercel, con separación entre frontend y backend y configuración por entorno. | <img src="https://skillicons.dev/icons?i=ts,vercel" height="28" alt="" /><br/>TypeScript · Vercel |
 
 ---
 
