@@ -30,9 +30,12 @@ I'm a **full stack developer from Uruguay 🇺🇾** with a backend-heavy mindse
 
 ## 🚀 What I'm building
 
+> 🌳 **Ceibo**: a growing family of open-source desktop tools for macOS, Windows & Linux. Local-first, no accounts, no cloud.
+
 | Project | What it does | Stack |
 | :-- | :-- | :--: |
 | <img src="https://raw.githubusercontent.com/fcireza/ceibo-cap/main/brand/png/app-icon-128.png" width="56" alt="ceibo-cap logo" /><br/>[**ceibo-cap**](https://github.com/fcireza/ceibo-cap) | Open-source, one-click screen recorder for macOS, Windows & Linux. It lives in your menu bar or tray and records the full screen or a single app, with system audio and mic. No accounts, no cloud. | <img src="https://skillicons.dev/icons?i=rust,swift" height="28" alt="" /><br/>Rust · Swift |
+| <img src="https://raw.githubusercontent.com/fcireza/ceibo-shot/main/brand/png/app-icon-128.png" width="56" alt="ceibo-shot logo" /><br/>[**ceibo-shot**](https://github.com/fcireza/ceibo-shot) | Open-source, Lightshot-style screenshot tool for macOS, Windows & Linux. One shortcut: select an area, annotate, copy or save. Menu bar / tray app. No accounts, no cloud. | <img src="https://skillicons.dev/icons?i=rust" height="28" alt="" /><br/>Rust |
 | <img src="https://raw.githubusercontent.com/fcireza/gentle-accounts/main/assets/logo-mark.svg" width="56" alt="gentle-accounts logo" /><br/>[**gentle-accounts**](https://github.com/fcireza/gentle-accounts) | Switch between your Claude, Codex and Anthropic accounts in Gentle Shell and pi without logging in again. Work and personal profiles, one command or a menu. | <img src="https://skillicons.dev/icons?i=ts" height="28" alt="" /><br/>TypeScript |
 | 🎁 [**discount-management-system**](https://github.com/fcireza/discount-management-system) | A discount engine with multiple discount types, modeled with OOP, polymorphism and the Factory pattern. Includes CRUD and discount simulation. | <img src="https://skillicons.dev/icons?i=dotnet,react,ts" height="28" alt="" /><br/>.NET · React · TypeScript |
 | 🌍 [**Portfolio**](https://fcireza.vercel.app) | Fullstack portfolio deployed on Vercel, with frontend/backend separation and environment-based configuration. | <img src="https://skillicons.dev/icons?i=ts,vercel" height="28" alt="" /><br/>TypeScript · Vercel |
